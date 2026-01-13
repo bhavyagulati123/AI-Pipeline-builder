@@ -1,0 +1,8 @@
+.react-flow-wrapper {
+  width: 100%;
+  height: 70vh;
+  min-height: 400px;
+  background: #e8ecf0;
+  border: 1px solid #ddd;
+}
+

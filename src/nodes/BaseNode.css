@@ -1,0 +1,83 @@
+.base-node {
+  min-width: 200px;
+  min-height: 80px;
+  border: 2px solid #333;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  display: inline-flex;
+  flex-direction: column;
+  position: relative;
+}
+.base-node:hover {
+  border-color: #4A90E2;
+  box-shadow: 0 8px 12px rgba(74, 144, 226, 0.15), 0 2px 4px rgba(74, 144, 226, 0.1);
+  transform: translateY(-1px);
+}
+
+.base-node-header {
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #1a1a1a;
+  font-size: 14px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  border-bottom: 2px solid #e1e8ed;
+  padding-bottom: 8px;
+}
+
+.base-node-title {
+  display: block;
+  color: #2c3e50;
+}
+
+.base-node-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: stretch;
+}
+
+.base-node-content label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: #555;
+  font-weight: 500;
+}
+
+.base-node-content input,
+.base-node-content select,
+.base-node-content textarea {
+  padding: 8px 12px;
+  border: 1.5px solid #ddd;
+  border-radius: 6px;
+  font-size: 13px;
+  font-family: inherit;
+  background: white;
+  transition: all 0.2s ease;
+  color: #333;
+}
+
+.base-node-content input:hover,
+.base-node-content select:hover,
+.base-node-content textarea:hover {
+  border-color: #bbb;
+}
+
+.base-node-content input:focus,
+.base-node-content select:focus,
+.base-node-content textarea:focus {
+  outline: none;
+  border-color: #4A90E2;
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+
+.base-node-content span {
+  font-size: 12px;
+  color: #777;
+  font-style: italic;
+}
+
